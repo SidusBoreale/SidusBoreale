@@ -1,3 +1,4 @@
+![Sidus Boreale](Banner.png)
 # ✦ Sidus Boreale
 
 *Ad astra per aspera — Through hardships to the stars.*
